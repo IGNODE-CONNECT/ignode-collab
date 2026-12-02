@@ -36,6 +36,11 @@ Your training dataset never touches IGNODE on its way to Colab. The trained mode
 
 [MIT](LICENSE) — you can fork these and customize freely. PRs welcome.
 
+## Third-party source
+
+- [`third-party/libplctag/`](third-party/libplctag/) — the unmodified source code of libplctag 2.7.2 (Mozilla Public
+  License 2.0), used by the IGNODE Gateway's EtherNet/IP connections.
+
 ---
 
 Maintained by IGNODE. For questions and full guides, see the IGNODE documentation site.
